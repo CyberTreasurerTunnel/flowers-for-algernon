@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/wtzOoqeyIbGW5z18n">
+  <a href="https://share.google/93WdxbpfWFkVOgxUG">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ Most study guides for Flowers for Algernon are shallow, outdated, or full of spo
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/wtzOoqeyIbGW5z18n">
+  <a href="https://share.google/93WdxbpfWFkVOgxUG">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -237,7 +237,7 @@ Updated occasionally by the community.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/wtzOoqeyIbGW5z18n">
+  <a href="https://share.google/93WdxbpfWFkVOgxUG">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
